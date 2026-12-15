@@ -2,8 +2,8 @@
 :root {
   --black: #10090c;
   --dark: #181014;
-  --maroon: #650f29;
-  --red: #9d2445;
+  --maroon: #4A0A1B;
+  --red: #68152B;
   --gold: #c5a477;
   --cream: #f2e9e7;
   --muted: #a99a9e;
@@ -59,7 +59,7 @@ img, video {
 }
 
 .logo span {
-  color: #b13b59;
+  color: #68152B;
 }
 
 .nav {
@@ -75,7 +75,7 @@ img, video {
 }
 
 .nav a:hover {
-  color: #d26a83;
+  color: #8A2438;
 }
 
 .nav-book {
@@ -128,7 +128,7 @@ img, video {
 .eyebrow {
   font-size: 10px;
   letter-spacing: 4px;
-  color: #d16a83;
+  color: #8A2438;
   margin-bottom: 24px;
 }
 
@@ -144,7 +144,7 @@ h1, h2, h3 {
 }
 
 .hero h1 span, h2 span {
-  color: #b23c5b;
+  color: #68152B;
 }
 
 .hero-description {
@@ -179,7 +179,7 @@ h1, h2, h3 {
 }
 
 .button-primary:hover {
-  background: #9b2545;
+  background: #8A2438;
   transform: translateY(-3px);
 }
 
@@ -363,11 +363,11 @@ h1, h2, h3 {
 
 .service:hover {
   padding-left: 20px;
-  background: rgba(100,15,41,.15);
+  background: rgba(74,10,27,.2);
 }
 
 .service > span {
-  color: #bd6077;
+  color: #68152B;
   font-size: 12px;
 }
 
@@ -421,7 +421,7 @@ h1, h2, h3 {
 .social-links a {
   font-size: 10px;
   letter-spacing: 1px;
-  color: #d16a83;
+  color: #68152B;
 }
 
 form {
@@ -449,7 +449,7 @@ form input, form select, form textarea {
 
 form input:focus, form textarea:focus,
 form select:focus {
-  border-color: #a33755;
+  border-color: #8A2438;
 }
 
 form textarea {
@@ -609,17 +609,16 @@ form button {
   font-size: 32px;
   margin-top: 45px;
   margin-bottom: 15px;
-  color: #d18a9c;
+  color: #68152B;
 }
 
 .legal h1 span {
-  color: #b23c5b;
+  color: #68152B;
 }
 
 .legal .button {
   margin-top: 45px;
 }
-
 
 @media(prefers-reduced-motion: reduce) {
   *, *::before, *::after {
