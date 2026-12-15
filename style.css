@@ -589,6 +589,38 @@ form button {
   }
 }
 
+.legal {
+  padding-top: 160px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.legal h1 {
+  font-size: clamp(55px, 8vw, 90px);
+  margin-bottom: 20px;
+}
+
+.legal > p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.legal h2 {
+  font-size: 32px;
+  margin-top: 45px;
+  margin-bottom: 15px;
+  color: #d18a9c;
+}
+
+.legal h1 span {
+  color: #b23c5b;
+}
+
+.legal .button {
+  margin-top: 45px;
+}
+
+
 @media(prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     scroll-behavior: auto !important;
